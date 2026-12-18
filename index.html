@@ -1,68 +1,175 @@
-<!DOCTYPE HTML>
-<html lang="fr">
-    <head>
-        <meta charset="utf-8">
-        <title>Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-        <script type="text/javascript" src="utilitaire.js"></script>
-    </head>
-    <body>
-        <header>
-            <h1>Portfolio</h1>
-            <div-hori>
-                <button class="menu-butt butt-accueil" onclick="redirection('index.html')" disabled>Accueil</button>
-                <button class="menu-butt butt-diplome" onclick="redirection('diplome.html')">Diplôme</button>
-                <button class="menu-butt butt-pro" onclick="redirection('professionnel.html')">Expérience professionnelle</button>
-                <button class="menu-butt butt-projet" onclick="redirection('projet_perso.html')">Projet personnel</button>
-                <button class="menu-butt butt-prof" onclick="redirection('engagement.html')">Engagement personnel</button>
-            </div-hori>
-        </header>
-        <main>
-            <div-hori>
-                <img src="asset/home/pdp.png" alt="PDP" class="pdp">
-                <div>
-                    <h1>
-                        Marie Bruyant 21 ans
-                    </h1>
-                    <p>
-                        Etudiante en <b>Master Informatique</b>, Cursus Master Ingénieurie, parcours Conception Logicielle à l’université de Poitiers.
-                    </p>
-                    <div-hori>
-                        <div>
-                            <h2>Centre d'interêts</h2>
-                            <ul>
-                                <li>Volley-ball</li>
-                                <li>Regarder des séries / animés</li>
-                                <li>Lire des romans / mangas</li>
-                                <li>Le piano</li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h2>Soft skills</h2>
-                            <ul>
-                                <li>Curiosité</li>
-                                <li>Autonomie</li>
-                                <li>Organisation</li>
-                                <li>Communication</li>
-                            </ul>
-                        </div>
-                    </div-hori>
-                </div>
-            </div-hori>
-        </main>
-        <footer>
-            <div-hori>
-                <img src="asset/home/link2.png" alt="Linkedin" class="icone">
-                <a href="http://linkedin.com/in/marie-bruyant">marie_bruyant</a>
-            </div-hori>
-            <div-hori>
-                <img src="asset/home/itch.png" alt="Mail" class="icone">
-                <a href="https://rainderiv.itch.io/">RainDerRiv - Itch.io</a>
-            </div-hori>
-            <div-hori>
-                <img src="asset/home/mail1.png" alt="Mail" class="icone">
-                <p>mar.bruyant@gmail.com</p>
-            </div-hori>
-        </footer>
-    </body>
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Marie Bruyant | Portfolio</title>
+		<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+	</head>
+	<body>
+		<div class="page">
+			<div class="top">
+				<nav>
+					<a href="#home">Home</a>
+					<a href="#education">Diplôme</a>
+					<a href="#experience">Expérience</a>
+					<a href="#projects">Projets</a>
+					<a href="#perso">Loisirs</a>
+				</nav>
+				<div class="theme">
+					<input type="checkbox" id="theme" checked><label for="theme"></label>
+				</div>
+				<header id="home">
+					<!-- Replace each src with your file, e.g. src="images/banner.jpg" -->
+					<img class="banner" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='360'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='36' text-anchor='middle' dy='.35em'%3EBanner%3C/text%3E%3C/svg%3E" alt="">
+					<img class="avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3EPhoto%3C/text%3E%3C/svg%3E" alt="Photo of Your Name">
+					<h1>Marie Bruyant</h1>
+					<p>Ingénieur d'étude et conception logicielle.</p>
+					<a class="button" href="mailto:mar.bruyant@gmail.com">M'écrire</a>
+				</header>
+			</div>
+
+			<section id="certification">
+				<h2>Certification</h2>
+				<div class="items">
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="BSc Computer Science logo">
+						<div>
+							<h3>Anglais TOEIC</h3>
+							<span>Université de Poitiers, 2026</span>
+							<p>Résultat : 935/990 - Niveau : B2</p>
+							<p><a href="#">View certificate</a></p>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="BSc Computer Science logo">
+						<div>
+							<h3>Cybersécurité OWASP</h3>
+							<span>Google Classroom, 2026</span>
+							<p>Validé</p>
+							<p><a href="#">View certificate</a></p>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section id="education">
+				<h2>Diplômes</h2>
+				<div class="items">
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="BSc Computer Science logo">
+						<div>
+							<h3>Master d'Informatique, parcours Conception Logicielle, label Cursus Master Ingénierie</h3>
+							<span>Université de Poitiers, 2026</span>
+							<p>Note : 15,246/20 - Mention : Bien - Classement : 11/40</p>
+							<p><a href="#">View certificate</a></p>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="Certification name logo">
+						<div>
+							<h3>Licence d'Informatique, label Cursus Master Ingénierie</h3>
+							<span>Université de Poitiers, 2024</span>
+							<p>Note : 15,595/20 - Mention : Bien - Classement : 6/79</p>
+							<p><a href="#">View certificate</a></p>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="Certification name logo">
+						<div>
+							<h3>Baccalauréat</h3>
+							<span>Lycée Paul Guérin, Niort, 2021</span>
+							<p>Note : 18,50/20 - Mention : Très bien avec les félicitations du jury</p>
+							<p>Spécialités : Numériques et Sciences Informatique & Mathématiques</p>
+							<p>Option : Mathématiques Expert</p>
+							<p>Spécialité de 1ère : Sciences de l'Ingénieur</p>	
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="Certification name logo">
+						<div>
+							<h3>Brevet des collèges</h3>
+							<span>Collège Jean Zay, Niort, 2018</span>
+							<p>Note : 752/800 - Mention : Très bien</p>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section id="experience">
+				<h2>Expériences professionnelles</h2>
+				<div class="items">
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="Software Developer Intern logo">
+						<div>
+							<h3>Software Developer Intern</h3>
+							<span>Company name, June to September 2025</span>
+							<p>What you built, the tools you used and the result it had.</p>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3ELogo%3C/text%3E%3C/svg%3E" alt="Teaching Assistant logo">
+						<div>
+							<h3>Teaching Assistant</h3>
+							<span>University name, 2024 to 2025</span>
+							<p>Helped students debug code and understand data structures.</p>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section id="projects">
+				<h2>Projets universitaire</h2>
+				<div class="items">
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3EImage%3C/text%3E%3C/svg%3E" alt="Project one image">
+						<div>
+							<h3>Project one</h3>
+							<span>Python, Flask</span>
+							<p>One or two sentences on the problem it solves.</p>
+							<a href="https://github.com/">See the code</a>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3EImage%3C/text%3E%3C/svg%3E" alt="Project two image">
+						<div>
+							<h3>Project two</h3>
+							<span>JavaScript, React</span>
+							<p>One or two sentences on the problem it solves.</p>
+							<a href="https://github.com/">See the code</a>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section id="perso">
+				<h2>Projets personnelles</h2>
+				<div class="items">
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3EImage%3C/text%3E%3C/svg%3E" alt="Project one image">
+						<div>
+							<h3>Project one</h3>
+							<span>Python, Flask</span>
+							<p>One or two sentences on the problem it solves.</p>
+							<a href="https://github.com/">See the code</a>
+						</div>
+					</article>
+					<article>
+						<img class="logo" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Crect width='100%25' height='100%25' fill='%23c9b0ff'/%3E%3Ctext x='50%25' y='50%25' fill='%232c1259' font-family='sans-serif' font-size='14' text-anchor='middle' dy='.35em'%3EImage%3C/text%3E%3C/svg%3E" alt="Project two image">
+						<div>
+							<h3>Project two</h3>
+							<span>JavaScript, React</span>
+							<p>One or two sentences on the problem it solves.</p>
+							<a href="https://github.com/">See the code</a>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<footer>
+					<a href="https://github.com/RainDeRiv">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/marie-bruyant/">LinkedIn</a> &nbsp; <a href="https://rainderiv.itch.io/">Itch.io</a>
+			</footer>
+		</div>
+	</body>
 </html>
